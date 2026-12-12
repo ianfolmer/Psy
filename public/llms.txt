@@ -1,0 +1,12 @@
+# Website
+
+## About
+Индивидуальные консультации психолога для взрослых: тревога, выгорание, отношения, самооценка, перемены
+
+## Pages
+- /contact - Contact page
+- / - Home page
+- /notfound - NotFound page
+
+---
+Generated on 2026-12-11

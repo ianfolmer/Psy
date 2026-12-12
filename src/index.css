@@ -1,0 +1,183 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ============================================================
+   Substrate design system — accent-AGNOSTIC base.
+   The accent block (--primary / --primary-foreground / --ring /
+   --chart-1 / --sidebar-primary*) is supplied per-project from
+   accents.json and merged in by the builder overlay.
+   ============================================================ */
+
+:root {
+  --primary: 250 54% 56%;
+  --primary-foreground: 40 40% 99%;
+  --ring: 250 54% 56%;
+  --chart-1: 250 54% 56%;
+  --sidebar-primary: 250 54% 56%;
+  --sidebar-primary-foreground: 40 40% 99%;
+  --sidebar-ring: 250 54% 56%;
+  --background: 40 33% 98.5%;
+  --foreground: 28 10% 12%;
+  --card: 40 40% 99.7%;
+  --card-foreground: 28 10% 12%;
+  --popover: 40 40% 99.7%;
+  --popover-foreground: 28 10% 12%;
+  --secondary: 38 16% 95.5%;
+  --secondary-foreground: 28 10% 18%;
+  --muted: 38 16% 95.5%;
+  --muted-foreground: 30 6% 44%;
+  --accent: 38 20% 93.5%;
+  --accent-foreground: 28 10% 18%;
+  --border: 36 14% 90%;
+  --input: 36 14% 88%;
+  --destructive: 4 72% 51%;
+  --destructive-foreground: 40 40% 99%;
+
+  --radius: 0.625rem;
+
+  --chart-2: 173 58% 39%;
+  --chart-3: 35 80% 55%;
+  --chart-4: 280 55% 60%;
+  --chart-5: 14 72% 49%;
+
+  --sidebar: 40 30% 97%;
+  --sidebar-foreground: 28 10% 12%;
+  --sidebar-accent: 38 20% 93.5%;
+  --sidebar-accent-foreground: 28 10% 18%;
+  --sidebar-border: 36 14% 90%;
+
+  --shadow-color: 28 18% 20%;
+}
+
+.dark {
+  --primary: 250 70% 70%;
+  --primary-foreground: 250 45% 13%;
+  --ring: 250 70% 70%;
+  --chart-1: 250 70% 70%;
+  --sidebar-primary: 250 70% 70%;
+  --sidebar-primary-foreground: 250 45% 13%;
+  --sidebar-ring: 250 70% 70%;
+  --background: 24 10% 8%;
+  --foreground: 40 18% 92%;
+  --card: 24 10% 10.5%;
+  --card-foreground: 40 18% 92%;
+  --popover: 24 10% 10.5%;
+  --popover-foreground: 40 18% 92%;
+  --secondary: 26 8% 16%;
+  --secondary-foreground: 40 18% 92%;
+  --muted: 26 8% 16%;
+  --muted-foreground: 36 8% 62%;
+  --accent: 26 8% 18%;
+  --accent-foreground: 40 18% 92%;
+  --border: 28 7% 20%;
+  --input: 28 7% 22%;
+  --destructive: 4 64% 56%;
+  --destructive-foreground: 40 40% 99%;
+
+  --chart-2: 173 50% 50%;
+  --chart-3: 35 75% 60%;
+  --chart-4: 280 55% 68%;
+  --chart-5: 14 70% 58%;
+
+  --sidebar: 24 10% 10%;
+  --sidebar-foreground: 40 18% 92%;
+  --sidebar-accent: 26 8% 18%;
+  --sidebar-accent-foreground: 40 18% 92%;
+  --sidebar-border: 28 7% 20%;
+
+  --shadow-color: 0 0% 0%;
+}
+
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  --color-chart-1: hsl(var(--chart-1));
+  --color-chart-2: hsl(var(--chart-2));
+  --color-chart-3: hsl(var(--chart-3));
+  --color-chart-4: hsl(var(--chart-4));
+  --color-chart-5: hsl(var(--chart-5));
+  --color-sidebar: hsl(var(--sidebar));
+  --color-sidebar-foreground: hsl(var(--sidebar-foreground));
+  --color-sidebar-primary: hsl(var(--sidebar-primary));
+  --color-sidebar-primary-foreground: hsl(var(--sidebar-primary-foreground));
+  --color-sidebar-accent: hsl(var(--sidebar-accent));
+  --color-sidebar-accent-foreground: hsl(var(--sidebar-accent-foreground));
+  --color-sidebar-border: hsl(var(--sidebar-border));
+  --color-sidebar-ring: hsl(var(--sidebar-ring));
+
+  --font-sans: Geist, Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: Newsreader, ui-serif, Georgia, Cambria, "Times New Roman", serif;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --shadow-xs: 0 1px 2px hsl(var(--shadow-color) / 0.05);
+  --shadow-sm: 0 1px 2px hsl(var(--shadow-color) / 0.06), 0 1px 3px hsl(var(--shadow-color) / 0.05);
+  --shadow-md: 0 2px 4px hsl(var(--shadow-color) / 0.05), 0 4px 10px hsl(var(--shadow-color) / 0.07);
+  --shadow-lg: 0 4px 10px hsl(var(--shadow-color) / 0.06), 0 14px 28px hsl(var(--shadow-color) / 0.09);
+  --shadow-xl: 0 10px 20px hsl(var(--shadow-color) / 0.08), 0 28px 56px hsl(var(--shadow-color) / 0.12);
+
+  --animate-accordion-down: accordion-down 0.2s ease-out;
+  --animate-accordion-up: accordion-up 0.2s ease-out;
+
+  @keyframes accordion-down {
+    from { height: 0; }
+    to { height: var(--radix-accordion-content-height); }
+  }
+
+  @keyframes accordion-up {
+    from { height: var(--radix-accordion-content-height); }
+    to { height: 0; }
+  }
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+h1 { letter-spacing: -0.028em; line-height: 1.08; }
+h2 { letter-spacing: -0.022em; line-height: 1.16; }
+h3 { letter-spacing: -0.016em; line-height: 1.28; }
+
+html:not(.preload) *,
+html:not(.preload) *::before,
+html:not(.preload) *::after {
+  transition-property: color, background-color, border-color, outline-color;
+  transition-timing-function: ease;
+  transition-duration: 150ms;
+}

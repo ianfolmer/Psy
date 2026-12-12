@@ -1,4 +1,4 @@
-# Нужен сайт психолога. В темных тонах
+# Сайт психолога
 
 Exported from Webby. A React + Vite + Tailwind + shadcn/ui single-page app.
 

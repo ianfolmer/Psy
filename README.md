@@ -1,4 +1,4 @@
-# Сайт психолога
+# psy
 
 Exported from Webby. A React + Vite + Tailwind + shadcn/ui single-page app.
 
